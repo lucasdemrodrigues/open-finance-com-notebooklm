@@ -28,7 +28,7 @@
 
 ## 🌐 Contexto
 
-Este repositório foi desenvolvido como parte do Bootcamp Santander em parceria com a DIO, explorando o uso do Gemini Notebook, anteriormente chamado NotebookLM, como ferramenta de apoio à aprendizagem ativa.
+Este repositório foi desenvolvido como entrega de um desafio do Bootcamp Santander, realizado em parceria com a DIO, e explora o uso do Gemini Notebook — anteriormente chamado NotebookLM — como ferramenta de apoio à aprendizagem ativa e à curadoria do conhecimento.
 
 O tema escolhido foi Open Finance, uma iniciativa que vem transformando o sistema financeiro brasileiro por meio do compartilhamento seguro de dados, possibilitando novas experiências para consumidores, instituições financeiras e fintechs.
 
